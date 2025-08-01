@@ -1,1 +1,1 @@
-Welcome to the Shardine wiki!
+Welcome to the Shardine wiki! See [Application features](https://github.com/vcastilla/Shardine/wiki/Application-features) for an overwiew of features and [Building from source](https://github.com/vcastilla/Shardine/wiki/Building-from-source) for building instructions.
